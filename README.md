@@ -26,22 +26,25 @@ The 72 features cover machine metadata, core and sub-component sensors, operatio
 
 ### Physical Propagation Architecture
 
-Rather than generating isolated random variables, telemetry values follow causal physical degradation pathways:
+Rather than generating isolated random variables, telemetry values follow interconnected physical degradation pathways:
 
-$$
-\text{Machine Age \& Load}
-\longrightarrow
-\text{Component Wear}
-\longrightarrow
-\text{Sensor Deviations}
-\longrightarrow
-\text{Health Decay}
-\longrightarrow
-\text{Failure / RUL Drop}
-$$
+```text
+Machine Age & Operational Load
+              |
+              v
+       Component Wear
+              |
+              v
+      Sensor Deviations
+              |
+              v
+        Health Decay
+              |
+              v
+     Failure Risk / RUL Drop
+```
 
 This physics-informed architecture introduces interconnected relationships between machine operating conditions, component degradation, sensor behavior, and failure risk.
-
 ---
 
 ## Repository Structure
