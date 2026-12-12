@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Large generated CSV datasets & model artifacts (keep sample_data.csv)
+*.csv
+!data/sample_data.csv
+*.joblib
+*.pkl
+
+# OS generated files
+.DS_Store
+Thumbs.db
